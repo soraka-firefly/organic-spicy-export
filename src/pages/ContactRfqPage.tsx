@@ -1,6 +1,8 @@
 import { useState } from 'react';
+import { STITCH_IMAGES } from '../data/products';
 import { RfqSubmission } from '../types';
 import { RfqForm } from '../components/RfqForm';
+import { SafeImage } from '../components/SafeImage';
 
 interface ContactRfqPageProps {
   selectedProductId?: string;
@@ -39,6 +41,13 @@ export function ContactRfqPage({
           <p className="font-body text-body-md text-on-surface-variant text-pretty">
             Chúng tôi làm việc trực tiếp với nhà nhập khẩu, nhà máy chế biến thực phẩm và chuỗi phân phối quốc tế. Hỗ trợ báo giá FOB/CIF, gửi mẫu kiểm nghiệm và đặt lịch tham quan nhà máy.
           </p>
+
+          <div className="overflow-hidden rounded-lg border border-outline-variant aspect-[16/9] bg-surface-container">
+            <SafeImage
+              src={STITCH_IMAGES.factoryProcessingLine}
+              alt="Nhà máy chế biến gia vị hữu cơ xuất khẩu Mộc Quế Việt"
+            />
+          </div>
 
           <div className="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-5">
             <div className="flex items-start justify-between gap-3">

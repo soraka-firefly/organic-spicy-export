@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { EXPORT_PRODUCTS } from '../data/products';
+import { EXPORT_PRODUCTS, STITCH_IMAGES } from '../data/products';
 import { PageRoute, ProductCategory } from '../types';
 import { SafeImage } from '../components/SafeImage';
 
@@ -125,14 +125,23 @@ export function CatalogPage({
           {filteredProducts.map((product) => (
             <article
               key={product.id}
-              className="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 h-full transition-transform duration-state-change hover:-translate-y-0.5"
+              className="group bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 h-full transition-transform duration-state-change hover:-translate-y-0.5"
             >
               <div className="flex flex-col gap-4">
                 <div
                   onClick={() => handleOpenProduct(product.id)}
                   className="overflow-hidden rounded-t-arch rounded-b-md aspect-[3/4] bg-surface-container-low cursor-pointer"
                 >
-                  <SafeImage src={product.cardImage} alt={product.cardAlt} />
+                  <SafeImage
+                    src={product.cardImage}
+                    fallbackSrc={
+                      product.category === 'pepper'
+                        ? STITCH_IMAGES.blackPepperCatalog
+                        : STITCH_IMAGES.cinnamonSticks
+                    }
+                    alt={product.cardAlt}
+                    className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                  />
                 </div>
                 <div className="flex flex-col gap-1">
                   <span className="font-label text-label-md text-primary uppercase tabular-nums">

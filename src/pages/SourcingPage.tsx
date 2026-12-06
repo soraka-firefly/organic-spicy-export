@@ -49,17 +49,26 @@ export function SourcingPage({ onNavigate, onSelectProduct }: SourcingPageProps)
             <article
               key={region.id}
               onClick={() => setSelectedRegionId(region.id)}
-              className={`bg-surface-container-lowest border rounded-lg p-6 flex flex-col gap-3 cursor-pointer transition-colors duration-state-change ${
+              className={`group bg-surface-container-lowest border rounded-lg p-6 flex flex-col gap-4 cursor-pointer transition-colors duration-state-change ${
                 isSelected
                   ? 'border-primary ring-1 ring-primary'
                   : 'border-outline-variant hover:border-outline'
               }`}
             >
-              <span className="font-label text-label-md text-primary">{region.tag}</span>
-              <h2 className="font-headline text-headline-md text-on-surface">{region.title}</h2>
-              <p className="font-body text-body-md text-on-surface-variant flex-1">
-                {region.description}
-              </p>
+              <div className="overflow-hidden rounded-md aspect-[4/3] bg-surface-container">
+                <SafeImage
+                  src={region.archImage}
+                  alt={region.archAlt}
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                />
+              </div>
+              <div className="flex flex-col gap-2 flex-1">
+                <span className="font-label text-label-md text-primary">{region.tag}</span>
+                <h2 className="font-headline text-headline-md text-on-surface">{region.title}</h2>
+                <p className="font-body text-body-md text-on-surface-variant flex-1">
+                  {region.description}
+                </p>
+              </div>
               <span className="font-label text-label-md text-secondary pt-2 border-t border-outline-variant tabular-nums">
                 {region.areaLabel}
               </span>

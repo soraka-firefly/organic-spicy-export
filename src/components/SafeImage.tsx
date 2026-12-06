@@ -1,15 +1,35 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 interface SafeImageProps {
   src: string;
   alt: string;
+  fallbackSrc?: string;
   className?: string;
 }
 
-export function SafeImage({ src, alt, className = 'w-full h-full object-cover' }: SafeImageProps) {
+export function SafeImage({
+  src,
+  alt,
+  fallbackSrc,
+  className = 'w-full h-full object-cover',
+}: SafeImageProps) {
+  const [currentSrc, setCurrentSrc] = useState(src);
   const [hasError, setHasError] = useState(false);
 
-  if (hasError || !src) {
+  useEffect(() => {
+    setCurrentSrc(src);
+    setHasError(false);
+  }, [src]);
+
+  const handleError = () => {
+    if (fallbackSrc && currentSrc !== fallbackSrc) {
+      setCurrentSrc(fallbackSrc);
+    } else {
+      setHasError(true);
+    }
+  };
+
+  if (hasError || !currentSrc) {
     return (
       <div
         role="img"
@@ -28,10 +48,11 @@ export function SafeImage({ src, alt, className = 'w-full h-full object-cover' }
 
   return (
     <img
-      src={src}
+      src={currentSrc}
       alt={alt}
+      loading="lazy"
       referrerPolicy="no-referrer"
-      onError={() => setHasError(true)}
+      onError={handleError}
       className={className}
     />
   );

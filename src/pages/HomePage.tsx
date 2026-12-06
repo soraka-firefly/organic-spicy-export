@@ -134,11 +134,12 @@ export function HomePage({ onNavigate, onSelectProduct }: HomePageProps) {
 
           {/* Arch-shaped Hero Image */}
           <div className="lg:col-span-5">
-            <div className="relative bg-surface-container-low p-4 rounded-t-arch rounded-b-lg border border-outline-variant">
+            <div className="group relative bg-surface-container-low p-4 rounded-t-arch rounded-b-lg border border-outline-variant">
               <div className="overflow-hidden rounded-t-arch rounded-b-md aspect-[3/4] bg-surface-container">
                 <SafeImage
                   src={STITCH_IMAGES.heroCinnamonHarvest}
                   alt="Phơi quế hữu cơ trên nong tre tại vùng núi Văn Yên, Yên Bái"
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-4 px-2 pb-2 flex items-center justify-between gap-4">
@@ -187,10 +188,15 @@ export function HomePage({ onNavigate, onSelectProduct }: HomePageProps) {
             {SOURCING_REGIONS.map((region) => (
               <article
                 key={region.id}
-                className="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-5 h-full transition-transform duration-state-change hover:-translate-y-0.5"
+                onClick={() => openProduct(region.productId)}
+                className="group bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-5 h-full cursor-pointer transition-transform duration-state-change hover:-translate-y-0.5"
               >
                 <div className="overflow-hidden rounded-t-arch rounded-b-md aspect-[3/4] bg-surface-container">
-                  <SafeImage src={region.archImage} alt={region.archAlt} />
+                  <SafeImage
+                    src={region.archImage}
+                    alt={region.archAlt}
+                    className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                  />
                 </div>
                 <div className="flex flex-col gap-2 flex-1">
                   <span className="font-label text-label-md text-primary tabular-nums">
@@ -355,9 +361,42 @@ export function HomePage({ onNavigate, onSelectProduct }: HomePageProps) {
         </div>
       </section>
 
+      {/* Panoramic Highland Forest Visual Interlude */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-gutter-xl pb-16">
+        <div className="group relative overflow-hidden rounded-xl border border-outline-variant aspect-[16/9] sm:aspect-[21/9] bg-surface-container">
+          <SafeImage
+            src={STITCH_IMAGES.sourcingYenBaiHills}
+            alt="Rừng quế hữu cơ Văn Yên, Yên Bái trong nắng sớm"
+            className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-on-surface/35 to-transparent flex items-end p-6 sm:p-10">
+            <div className="max-w-2xl flex flex-col gap-2 text-surface">
+              <span className="font-label text-label-md text-secondary-container uppercase tracking-wider">
+                3.400 Hecta Rừng Gia vị Hữu cơ Liên kết
+              </span>
+              <h2 className="font-headline text-headline-md sm:text-headline-lg text-surface text-balance">
+                Canh tác bền vững cùng 1.800+ hộ nông dân vùng cao
+              </h2>
+              <div className="pt-2">
+                <button
+                  type="button"
+                  onClick={() => onNavigate('sourcing')}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-DEFAULT bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container-low transition-colors"
+                >
+                  <span>Khám phá Vùng nguyên liệu</span>
+                  <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                    arrow_forward
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Factory Capabilities Teaser Banner */}
       <section className="max-w-7xl mx-auto px-4 sm:px-gutter-xl pb-16">
-        <div className="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="group bg-surface-container-lowest border border-outline-variant rounded-xl p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-6 flex flex-col gap-4">
             <span className="font-label text-label-md text-secondary uppercase tracking-wider">
               Năng lực Sản xuất &amp; An toàn Thực phẩm
@@ -393,6 +432,7 @@ export function HomePage({ onNavigate, onSelectProduct }: HomePageProps) {
               <SafeImage
                 src={STITCH_IMAGES.factoryProcessingLine}
                 alt="Dây chuyền chế biến gia vị xuất khẩu chuẩn ISO 22000"
+                className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
             </div>
           </div>

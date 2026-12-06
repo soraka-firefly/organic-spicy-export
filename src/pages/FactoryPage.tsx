@@ -95,6 +95,7 @@ export function FactoryPage({ onNavigate }: FactoryPageProps) {
               <div className="overflow-hidden rounded-t-arch rounded-b-md aspect-[4/3] bg-surface-container">
                 <SafeImage
                   src={STITCH_IMAGES.factoryQcLab}
+                  fallbackSrc={STITCH_IMAGES.factoryProcessingLine}
                   alt="Phòng Lab kiểm nghiệm tinh dầu và vi sinh"
                 />
               </div>

@@ -1,26 +1,19 @@
 import { ExportProduct } from '../types';
 
 export const STITCH_IMAGES = {
-  heroCinnamonHarvest:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAOWt6MXeaJqudmRT_RrozP1V3PnSNw1BrIje5o0jXkfQBfsvxu2h0QOkxLxsLh_an5tkzKveO8Pfn0qVLk5_VLdlvjSNhmVxhjwBXtFCsWYvzSk5n2t04A0Q844IhXf0qOeUhHflQtOSTwjehG_Bw7CpKZrL9N9UbJS2K2oPtkDOAXOy8q4wbLjXp5acy0sQq31fcUQKNry_3Gn86B3dO3fSyHtjpbe66as0FSAJgjwoftiWk-KgJyeNUuDvqZ9Q',
-  cinnamonSticks:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDh4Zo4REPa4vZoIhTebp-fy9zO55u4zVhbAbDq9D4jtCumstRhpbVz1egaKHw68cWEn8E3s93w_THMxe2SyZG_gdwMbXJeMXWj4hay6UxPZ-oPf7dQn2PQUbnE1C363HWu1EaAtJ85P0qOXb8JJp3kKpSAuvEePIzrkyaImYRSHAr4HoiwZxL2jDGhgAwyy5GclkEIDcWP0AhK4hIrhDoY-44rhCopLy7FvRDuZX3ogTJGE7y38gVvWAk6Ayr5Nhfb',
-  blackPepperHome:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAIk4ZRMtXxwF9rD4EnVc1O5FeTn1mU2ikJr6j-9Hnuhs2lTtK_zRekY5GJa6TI1a1tQRiJdYlnUSw7jKfF5jg6Ha_Dh0jOyXdIxmgn8oa_4jmD7k4wixexxhQr_RzjdJyVR1JTCbBLladctOccxKxu0Xrjh4C5wkE-EYWCkSFzqD5SvFrOmjvOWNBy7Ayq-PQ4POU3CwmsAf5nciFJ5X6puLbsRICQ0AxKpMbWQR4kwFpS8ielEVZjd6g',
-  blackPepperCatalog:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAXA1SxFYKdgsWttZUBaqvXCW9mzsFxOaDsSmhJDphkS1IUJX9XKsWtu4dOrDkBQ-h_YmCZqzt7eWq6UZzvbps5TgpmE8ZX2NOu9t9ENiU-V414xXQbD5EbHjIyID9YtHNx-t_p9y9F2G-ZyLJlhRWSae2IoplfJCKosKpsyQjnancOi_zbHrQdaZgA94XMKA-V_zqgU_r6Hcnt806TySxNzuM9MnhNsKWGCbggy4zQtSbN1YfLfxvVk1syBA',
-  starAnise:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB3t5h2vmPmfF6rJEcJf81S8-GtcckhoYfe-F1iG-74pP_QcQpD2OY4w3JMWbgzzSl-Ta8sJj7iRqp04QCP-x000h69N83zoDe39rMCy0YvEyGKsKRZBUD_A_O4t_H2vJ7YGQmH82thsUbU9xYVoIYhHiEw2aPMXL590BTQGVJ4SKSsAO71oX7aXG051zc1N_bHTvqBOcqxjckvPhiiIkdbHFdYw-L8zvcxxE1d4bnERWalQg6RBMjf6M3Y',
+  heroCinnamonHarvest: '/src/assets/images/hero_cinnamon_harvest_1796589762017.jpg',
+  cinnamonSticks: '/src/assets/images/product_cigar_cinnamon_1796589753064.jpg',
+  blackPepperHome: '/src/assets/images/product_black_pepper_1796589752110.jpg',
+  blackPepperCatalog: '/src/assets/images/product_black_pepper_1796589752110.jpg',
+  starAnise: '/src/assets/images/product_star_anise_1796589762348.jpg',
   cinnamonPowder:
     'https://lh3.googleusercontent.com/aida/ALJJyrB_rLa-xpSTq64kCFaf-67cBqLMI26OWqZS5yvXSKIoCuV6jFAmnNaGj-BiWXTzskobZBE2uA8FBP790PaYfqK1wS-I8mmudbSl9mcli5szODvawLMJvn2C9oru1CfwVLTqk6tb0BhAUg-PXnmz-ebeIbto0uV9oNdB0bEZe5hANNXzd9BlcNjYP07n9XLWDcAfVY0Qd8xL2MWQNAX6cogdp7JAGMOJXUlG0sH6shxUya-ifhfOEWdfq8XQwKJg2v6N',
   whitePepper:
     'https://lh3.googleusercontent.com/aida/ALJJyrBFB83Ewa0EVPHnJ-07r9603ZPalFtaQmd3DbeZqDpY0COQcSgAKiC_vOk_IVX83h9nzFrum0FuWb9uG8WheozGFUIC_LQnMXjwOjce3sd0K5-nvvX3n8rwWh8d1YWVqBRDl_5A0Yd0k-xI1p5dGzUTLavV2hU8Lx3f74aipWtDlUQNshPf7K44LQHRKQZdUWXWGAiCTLMJ-NjxlZUqg03qIOdbMlngcglNM3NtIQNXsw-Nf_xsGv0JWmcuFZ9m',
-  factoryProcessingLine:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDrarMw8e5Dk7Xf4gWwJLeNMC5-T0jtb4i_3cBl3q51TrgXptOxVt76oooTxw1jF_F2EVCwYoS3ieSTRg6VVAOSda4y53eqKPx_gcSJrnvftFkr1YyRJhpllrXTaNCeNTi3WITdoFesKukAeaJkEE9OoXtg9IRWb8e3ly0lTmfyx3Q2WWqKOnl3ejGJtU_ZRY2bZtYbM8yWhPImn5JRYYBiEqzV9geqWy7TD7qpmAUZiimfXd0wQvWGZ4I-7E-YERDo',
+  factoryProcessingLine: '/src/assets/images/factory_steam_line_1796589757094.jpg',
   factoryQcLab:
     'https://lh3.googleusercontent.com/aida/ALJJyrBPlXgWL05gaeXdvw_2zE7QZl3EiK8Y9rzmHaPXZvxl7yobTxkQ9t-d8TlELSDIBd5W0LhoyI9S3pOheV2DpYAA1sYn8N0RdqRR9Qr1LCapbBXo-5ke_UJgXKvAZA3kKi9pA5UeW8ZkqeZpXcbezKFNu9NoL8utVdDQiaerDWrxfyGV2WWf3RzNdGSBgUrPllihGjZkcMWLHxOiksAMKzOBAxauUVMqRu13__TphLKx2ZVB4o0ws1b3',
-  sourcingYenBaiHills:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB9-5XQvmomxv6XAlE_O7FvOaQYO4GV9nbVBcLzFwakXNmyxKMNp7i-G7LKxxJ9YzlRymS357BK9ATS0BCmlDsnAkNCyE_6jqn7F_TeTKrnJkXpvxI7cPlYOJM8-HJRak2C3ASNdTpyki5VqlMtH9KyMZ9xcrHfdfdZ3_Yu2lCN065KJR460YKYqHmgyKDuiEqTPuWYbxbnSIONlV4nZwtZG2eIbv9rBeDnZRi0Ht2fsch0b9LIIyGUgbMIlMcC',
+  sourcingYenBaiHills: '/src/assets/images/sourcing_yenbai_hills_1796589762507.jpg',
 };
 
 export const EXPORT_PRODUCTS: ExportProduct[] = [

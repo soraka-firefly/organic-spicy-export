@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { EXPORT_PRODUCTS } from '../data/products';
+import { EXPORT_PRODUCTS, STITCH_IMAGES } from '../data/products';
 import { PageRoute, RfqSubmission } from '../types';
 import { SafeImage } from '../components/SafeImage';
 import { RfqForm } from '../components/RfqForm';
@@ -40,6 +40,12 @@ export function ProductDetailPage({
   };
 
   const activeImage = product.gallery[activeImageIndex] ?? product.gallery[0];
+  const fallbackImg =
+    product.category === 'pepper'
+      ? STITCH_IMAGES.blackPepperCatalog
+      : product.id === 'star-anise'
+      ? STITCH_IMAGES.starAnise
+      : STITCH_IMAGES.cinnamonSticks;
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-gutter-xl py-10 flex flex-col gap-12">
@@ -95,7 +101,11 @@ export function ProductDetailPage({
         <div className="lg:col-span-5 flex flex-col gap-4">
           <div className="bg-surface-container-lowest border border-outline-variant rounded-lg p-4">
             <div className="overflow-hidden rounded-t-arch rounded-b-md aspect-[3/4] bg-surface-container-low">
-              <SafeImage src={activeImage.src} alt={activeImage.alt} />
+              <SafeImage
+                src={activeImage.src}
+                fallbackSrc={fallbackImg}
+                alt={activeImage.alt}
+              />
             </div>
             <p className="font-body text-body-sm text-on-surface-variant mt-3 text-center">
               {activeImage.caption}
@@ -115,7 +125,13 @@ export function ProductDetailPage({
                       : 'border border-outline-variant opacity-80 hover:opacity-100'
                   }`}
                 >
-                  <SafeImage src={img.src} alt={img.alt} />
+                  <SafeImage
+                    src={img.src}
+                    fallbackSrc={
+                      idx === 2 ? STITCH_IMAGES.factoryProcessingLine : fallbackImg
+                    }
+                    alt={img.alt}
+                  />
                 </button>
               );
             })}
