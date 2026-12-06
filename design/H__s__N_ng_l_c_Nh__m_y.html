@@ -1,0 +1,314 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hồ sơ Năng lực Nhà máy — Mộc Quế Việt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="472a6234bbe6ec99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sand': '#F4EFE6',
+        'cinnamon': '#9A3412',
+        'olive': '#3F6212',
+        'earth': '#292524',
+        'primary': '#9A3412',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFDBD1',
+        'on-primary-container': '#3A0A00',
+        'secondary': '#3F6212',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D8E8C1',
+        'on-secondary-container': '#102000',
+        'surface': '#F4EFE6',
+        'surface-container-lowest': '#FDFBF7',
+        'surface-container-low': '#EFE9DD',
+        'surface-container': '#E7E2D9',
+        'surface-container-high': '#DED7CA',
+        'on-surface': '#292524',
+        'on-surface-variant': '#57423C',
+        'outline': '#7A7770',
+        'outline-variant': '#CAC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col antialiased">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-6">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-none">Mộc Quế Việt</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Organic Spices Export</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-7">
+        <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Trang chủ</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Sản phẩm</a>
+        <a href="../product-detail/ProductDetail.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Chi tiết B2B</a>
+        <a href="../factory-profile/FactoryProfile.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1">Nhà máy</a>
+        <a href="../sourcing-sustainability/SourcingSustainability.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Vùng nguyên liệu</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="../contact-rfq/ContactRFQ.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:opacity-90">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">request_quote</span>
+          <span data-design-text-token="label-lg">Yêu cầu Báo giá (RFQ)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Banner -->
+    <section class="max-w-7xl mx-auto px-gutter-xl py-12 lg:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase tracking-wider">Hồ sơ Năng lực Nhà máy (Factory Profile)</span>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">
+            Quy mô 12.000 Tấn/Năm &amp; Kiểm soát An toàn Thực phẩm Toàn diện
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            Hai tổ hợp nhà máy chế biến tại Yên Bái (18.000 m²) và Gia Lai (12.000 m²) được đầu tư dây chuyền tiệt trùng hơi nước, máy tách màu quang học và kho lạnh bảo quản độ ẩm tiêu chuẩn quốc tế.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="../contact-rfq/ContactRFQ.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-2 px-6 py-3 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>
+              <span data-design-text-token="label-lg">Đặt lịch Audit Nhà máy</span>
+            </a>
+            <a href="../product-detail/ProductDetail.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-2 px-6 py-3 rounded-DEFAULT border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+              <span data-design-text-token="label-lg">Xem Chứng nhận &amp; CoA</span>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="overflow-hidden rounded-xl border border-outline-variant aspect-[16/9]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrarMw8e5Dk7Xf4gWwJLeNMC5-T0jtb4i_3cBl3q51TrgXptOxVt76oooTxw1jF_F2EVCwYoS3ieSTRg6VVAOSda4y53eqKPx_gcSJrnvftFkr1YyRJhpllrXTaNCeNTi3WITdoFesKukAeaJkEE9OoXtg9IRWb8e3ly0lTmfyx3Q2WWqKOnl3ejGJtU_ZRY2bZtYbM8yWhPImn5JRYYBiEqzV9geqWy7TD7qpmAUZiimfXd0wQvWGZ4I-7E-YERDo" alt="Dây chuyền tiệt trùng hơi nước và đóng gói tại nhà máy Mộc Quế Việt" class="w-full h-full object-cover" data-stitch-original-src="7590fc3bb5194a6a===../../images/factory_processing_line.jpg">
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Scale Metrics -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-1">
+          <span class="font-headline text-headline-lg text-primary tabular-nums">30.000 m²</span>
+          <span class="font-title text-title-md text-on-surface">Tổng diện tích 2 Nhà máy</span>
+          <span class="font-body text-body-sm text-on-surface-variant">KCN Nam Yên Bái &amp; Chư Sê, Gia Lai</span>
+        </div>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-1">
+          <span class="font-headline text-headline-lg text-primary tabular-nums">12.000 MT</span>
+          <span class="font-title text-title-md text-on-surface">Công suất chế biến / năm</span>
+          <span class="font-body text-body-sm text-on-surface-variant">Đáp ứng hợp đồng dài hạn 12 tháng</span>
+        </div>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-1">
+          <span class="font-headline text-headline-lg text-secondary tabular-nums">100%</span>
+          <span class="font-title text-title-md text-on-surface">Tiệt trùng hơi nước (Steam)</span>
+          <span class="font-body text-body-sm text-on-surface-variant">Không chiếu xạ, an toàn vi sinh EU</span>
+        </div>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-1">
+          <span class="font-headline text-headline-lg text-on-surface tabular-nums">45+ Cont/tháng</span>
+          <span class="font-title text-title-md text-on-surface">Năng lực xuất khẩu FCL</span>
+          <span class="font-body text-body-sm text-on-surface-variant">Cảng Hải Phòng &amp; Cát Lái</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality Control & Processing Flow -->
+    <section class="bg-surface-container-low border-y border-outline-variant py-16">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-t-arch rounded-b-lg p-4">
+            <div class="overflow-hidden rounded-t-arch rounded-b-md aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPlXgWL05gaeXdvw_2zE7QZl3EiK8Y9rzmHaPXZvxl7yobTxkQ9t-d8TlELSDIBd5W0LhoyI9S3pOheV2DpYAA1sYn8N0RdqRR9Qr1LCapbBXo-5ke_UJgXKvAZA3kKi9pA5UeW8ZkqeZpXcbezKFNu9NoL8utVdDQiaerDWrxfyGV2WWf3RzNdGSBgUrPllihGjZkcMWLHxOiksAMKzOBAxauUVMqRu13__TphLKx2ZVB4o0ws1b3" alt="Phòng Lab kiểm nghiệm tinh dầu và vi sinh" class="w-full h-full object-cover" data-stitch-original-src="5707e15b065e4ddf===../../images/factory_qc_lab.jpg">
+            </div>
+            <div class="pt-4 px-2 pb-1">
+              <span class="font-label text-label-md text-secondary block">PHÒNG LAB NỘI BỘ CHUẨN ISO/IEC 17025</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Kiểm tra tinh dầu, độ ẩm, tro tổng và tạp chất trước khi đóng kiện.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-primary uppercase tracking-wider">Quy trình Chế biến 6 Bước Khép kín</span>
+            <h2 class="font-headline text-headline-lg text-on-surface">Từ vùng nguyên liệu đến Container xuất khẩu</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-primary">Bước 1 • Tiếp nhận &amp; Phân loại</span>
+              <p class="font-body text-body-sm text-on-surface-variant">Kiểm tra độ ẩm đầu vào, mã hóa lô hàng theo từng hợp tác xã trồng quế/tiêu.</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-primary">Bước 2 • Rửa sạch &amp; Sấy nhiệt kín</span>
+              <p class="font-body text-body-sm text-on-surface-variant">Sấy tuần hoàn ở 45–50°C giúp giữ nguyên hàm lượng tinh dầu và màu sắc tự nhiên.</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-primary">Bước 3 • Tách màu Laser &amp; Sàng rung</span>
+              <p class="font-body text-body-sm text-on-surface-variant">Loại bỏ hoàn toàn tạp chất, hạt lép và mảnh vỡ dưới 0.5%.</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-primary">Bước 4 • Tiệt trùng Hơi nước (Steam)</span>
+              <p class="font-body text-body-sm text-on-surface-variant">Diệt khuẩn 99.9% (Salmonella, E.Coli âm tính) mà không làm biến đổi hương vị.</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-primary">Bước 5 • Dò kim loại &amp; Đóng gói</span>
+              <p class="font-body text-body-sm text-on-surface-variant">Kiểm tra qua máy dò kim loại Fe/Non-Fe/SUS trước khi niêm phong bao Kraft/Carton.</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-primary">Bước 6 • Cấp CoA &amp; Xuất cảng</span>
+              <p class="font-body text-body-sm text-on-surface-variant">Lưu mẫu đối chứng 24 tháng, cấp CoA độc lập SGS/Eurofins theo yêu cầu Buyer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Food Safety Certifications -->
+    <section class="max-w-7xl mx-auto px-gutter-xl py-16 flex flex-col gap-8">
+      <div class="flex flex-col gap-2 max-w-2xl">
+        <span class="font-label text-label-md text-secondary uppercase tracking-wider">Chứng nhận Quốc tế</span>
+        <h2 class="font-headline text-headline-lg text-on-surface">Sẵn sàng thông quan tại các thị trường khó tính nhất</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-lg text-on-surface">ISO 22000:2018 &amp; HACCP</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">verified_user</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant">Hệ thống quản lý an toàn thực phẩm được tái đánh giá định kỳ hàng năm bởi tổ chức quốc tế.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-lg text-on-surface">USDA &amp; EU Organic</span>
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">eco</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant">Chứng nhận vùng nguyên liệu và dây chuyền chế biến hữu cơ tách biệt hoàn toàn với hàng thông thường.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-lg text-on-surface">FDA, Halal &amp; Kosher</span>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">public</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant">Đăng ký cơ sở thực phẩm FDA Hoa Kỳ và chứng nhận Halal/Kosher cho thị trường Trung Đông &amp; Bắc Mỹ.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-on-surface text-surface border-t border-outline-variant mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-lg text-surface">Mộc Quế Việt</span>
+        </div>
+        <p class="font-body text-body-sm text-outline-variant">
+          Công ty TNHH Xuất khẩu Gia vị &amp; Nông sản Hữu cơ Mộc Quế Việt. Kết nối nông sản bản địa với thị trường quốc tế.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Danh mục B2B</span>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Quế Rừng Yên Bái (Cassia)</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hồ tiêu Đen &amp; Trắng</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hoa Hồi &amp; Thảo quả</a>
+        <a href="../product-detail/ProductDetail.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Thông số &amp; Báo giá (RFQ)</a>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Năng lực &amp; Nguồn gốc</span>
+        <a href="../factory-profile/FactoryProfile.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hồ sơ Nhà máy ISO 22000</a>
+        <a href="../sourcing-sustainability/SourcingSustainability.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Vùng nguyên liệu Hữu cơ</a>
+        <a href="../factory-profile/FactoryProfile.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Chứng nhận USDA / EU Organic</a>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Phòng Xuất khẩu</span>
+        <span class="font-body text-body-sm text-outline-variant">export@mocqueviet.vn</span>
+        <span class="font-body text-body-sm text-outline-variant tabular-nums">+84 24 3918 4500</span>
+        <span class="font-body text-body-sm text-outline-variant">Nhà máy 1: KCN Nam Yên Bái</span>
+        <span class="font-body text-body-sm text-outline-variant">Nhà máy 2: Chư Sê, Gia Lai</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

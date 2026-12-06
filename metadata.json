@@ -1,0 +1,6 @@
+{
+  "name": "Mộc Quế Việt — Xuất khẩu Gia vị & Nông sản Hữu cơ",
+  "description": "Cổng thông tin B2B xuất khẩu quế rừng Yên Bái, hồ tiêu Chư Sê và hoa hồi Lạng Sơn đạt chuẩn USDA/EU Organic & ISO 22000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ &amp; Yêu cầu Báo giá (RFQ) — Mộc Quế Việt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="472a6234bbe6ec99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sand': '#F4EFE6',
+        'cinnamon': '#9A3412',
+        'olive': '#3F6212',
+        'earth': '#292524',
+        'primary': '#9A3412',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFDBD1',
+        'on-primary-container': '#3A0A00',
+        'secondary': '#3F6212',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D8E8C1',
+        'on-secondary-container': '#102000',
+        'surface': '#F4EFE6',
+        'surface-container-lowest': '#FDFBF7',
+        'surface-container-low': '#EFE9DD',
+        'surface-container': '#E7E2D9',
+        'surface-container-high': '#DED7CA',
+        'on-surface': '#292524',
+        'on-surface-variant': '#57423C',
+        'outline': '#7A7770',
+        'outline-variant': '#CAC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col antialiased">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-6">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-none">Mộc Quế Việt</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Organic Spices Export</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-7">
+        <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Trang chủ</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Sản phẩm</a>
+        <a href="../product-detail/ProductDetail.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Chi tiết B2B</a>
+        <a href="../factory-profile/FactoryProfile.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Nhà máy</a>
+        <a href="../sourcing-sustainability/SourcingSustainability.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Vùng nguyên liệu</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="../contact-rfq/ContactRFQ.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:opacity-90">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">request_quote</span>
+          <span data-design-text-token="label-lg">Yêu cầu Báo giá (RFQ)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="max-w-7xl mx-auto px-gutter-xl py-12 lg:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <!-- Left Export Desk Info -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <span class="font-label text-label-md text-primary uppercase tracking-wider">Cổng Giao dịch B2B &amp; Xuất khẩu</span>
+          <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">
+            Kết nối Trực tiếp Phòng Xuất khẩu Mộc Quế Việt
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty">
+            Chúng tôi làm việc trực tiếp với nhà nhập khẩu, nhà máy chế biến thực phẩm và chuỗi phân phối quốc tế. Hỗ trợ báo giá FOB/CIF, gửi mẫu kiểm nghiệm và đặt lịch tham quan nhà máy.
+          </p>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-5">
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-0.5" aria-hidden="true">mail</span>
+              <div>
+                <span class="font-label text-label-md text-on-surface block">Phòng Kinh doanh Xuất khẩu (Export Desk)</span>
+                <span class="font-body text-body-md text-on-surface-variant">export@mocqueviet.vn</span>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-0.5" aria-hidden="true">call</span>
+              <div>
+                <span class="font-label text-label-md text-on-surface block">Hotline / WhatsApp / WeChat B2B</span>
+                <span class="font-body text-body-md text-on-surface-variant tabular-nums">+84 24 3918 4500 • +84 912 884 210</span>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-secondary mt-0.5" aria-hidden="true">location_on</span>
+              <div>
+                <span class="font-label text-label-md text-on-surface block">Trụ sở &amp; Nhà máy</span>
+                <span class="font-body text-body-sm text-on-surface-variant block">VP Hà Nội: Tầng 8, Tòa nhà Nam Á, Cầu Giấy, Hà Nội</span>
+                <span class="font-body text-body-sm text-on-surface-variant block">Nhà máy 1: KCN Nam Yên Bái • Nhà máy 2: Chư Sê, Gia Lai</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant rounded-lg p-5 flex flex-col gap-2">
+            <span class="font-label text-label-md text-secondary">Điều khoản Thương mại Tiêu chuẩn</span>
+            <span class="font-body text-body-sm text-on-surface-variant">• Incoterms: FOB Hải Phòng / Cát Lái, CIF, CFR</span>
+            <span class="font-body text-body-sm text-on-surface-variant">• Thanh toán: T/T (30% cọc, 70% theo bản sao B/L) hoặc L/C at sight</span>
+          </div>
+        </div>
+
+        <!-- Right Complete RFQ Form -->
+        <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-xl p-8">
+          <h2 class="font-headline text-headline-lg text-on-surface mb-2">Phiếu Yêu cầu Báo giá &amp; Mẫu thử (RFQ)</h2>
+          <p class="font-body text-body-sm text-on-surface-variant mb-6">Phản hồi báo giá chính thức bằng tiếng Việt hoặc tiếng Anh trong vòng 24 giờ.</p>
+
+          <form class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Họ tên &amp; Chức vụ người liên hệ *</span>
+              <input type="text" placeholder="VD: Nguyễn Minh Tuấn — Purchasing Manager" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Tên Công ty Nhập khẩu *</span>
+              <input type="text" placeholder="VD: EuroSpice Trading GmbH" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Email doanh nghiệp *</span>
+              <input type="email" placeholder="buyer@company.com" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Quốc gia &amp; Cảng đích (POD) *</span>
+              <input type="text" placeholder="VD: Rotterdam, Netherlands" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Mặt hàng quan tâm</span>
+              <select class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option>Quế Ống Điếu (Cigar Cassia - HS 0906.11.00)</option>
+                <option>Quế Chẻ / Quế Vụn (Split Cassia - HS 0906.19.00)</option>
+                <option>Hồ tiêu Đen 550g/L Steam (HS 0904.11.20)</option>
+                <option>Hồ tiêu Trắng 630g/L (HS 0904.11.10)</option>
+                <option>Hoa Hồi 8 cánh (Star Anise - HS 0909.61.00)</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Sản lượng &amp; Điều kiện (Incoterms)</span>
+              <input type="text" placeholder="VD: 1x40ft HC — CIF Rotterdam" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="sm:col-span-2 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Yêu cầu kỹ thuật riêng (Tinh dầu, độ ẩm, đóng gói OEM)</span>
+              <textarea rows="3" placeholder="Ghi rõ yêu cầu về hàm lượng tinh dầu, chứng nhận Organic hoặc bao bì nhãn riêng..." class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+            </label>
+
+            <div class="sm:col-span-2 pt-2">
+              <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg">Gửi Yêu cầu Báo giá Chính thức</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-on-surface text-surface border-t border-outline-variant mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-lg text-surface">Mộc Quế Việt</span>
+        </div>
+        <p class="font-body text-body-sm text-outline-variant">
+          Công ty TNHH Xuất khẩu Gia vị &amp; Nông sản Hữu cơ Mộc Quế Việt. Kết nối nông sản bản địa với thị trường quốc tế.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Danh mục B2B</span>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Quế Rừng Yên Bái (Cassia)</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hồ tiêu Đen &amp; Trắng</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hoa Hồi &amp; Thảo quả</a>
+        <a href="../product-detail/ProductDetail.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Thông số &amp; Báo giá (RFQ)</a>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Năng lực &amp; Nguồn gốc</span>
+        <a href="../factory-profile/FactoryProfile.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hồ sơ Nhà máy ISO 22000</a>
+        <a href="../sourcing-sustainability/SourcingSustainability.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Vùng nguyên liệu Hữu cơ</a>
+        <a href="../factory-profile/FactoryProfile.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Chứng nhận USDA / EU Organic</a>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Phòng Xuất khẩu</span>
+        <span class="font-body text-body-sm text-outline-variant">export@mocqueviet.vn</span>
+        <span class="font-body text-body-sm text-outline-variant tabular-nums">+84 24 3918 4500</span>
+        <span class="font-body text-body-sm text-outline-variant">Nhà máy 1: KCN Nam Yên Bái</span>
+        <span class="font-body text-body-sm text-outline-variant">Nhà máy 2: Chư Sê, Gia Lai</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

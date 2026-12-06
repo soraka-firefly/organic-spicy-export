@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vùng Nguyên liệu &amp; Phát triển Bền vững — Mộc Quế Việt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="472a6234bbe6ec99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sand': '#F4EFE6',
+        'cinnamon': '#9A3412',
+        'olive': '#3F6212',
+        'earth': '#292524',
+        'primary': '#9A3412',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFDBD1',
+        'on-primary-container': '#3A0A00',
+        'secondary': '#3F6212',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D8E8C1',
+        'on-secondary-container': '#102000',
+        'surface': '#F4EFE6',
+        'surface-container-lowest': '#FDFBF7',
+        'surface-container-low': '#EFE9DD',
+        'surface-container': '#E7E2D9',
+        'surface-container-high': '#DED7CA',
+        'on-surface': '#292524',
+        'on-surface-variant': '#57423C',
+        'outline': '#7A7770',
+        'outline-variant': '#CAC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col antialiased">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-6">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-none">Mộc Quế Việt</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase tracking-wider">Organic Spices Export</span>
+        </div>
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-7">
+        <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Trang chủ</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Sản phẩm</a>
+        <a href="../product-detail/ProductDetail.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Chi tiết B2B</a>
+        <a href="../factory-profile/FactoryProfile.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Nhà máy</a>
+        <a href="../sourcing-sustainability/SourcingSustainability.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1">Vùng nguyên liệu</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="../contact-rfq/ContactRFQ.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-DEFAULT bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change hover:opacity-90">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">request_quote</span>
+          <span data-design-text-token="label-lg">Yêu cầu Báo giá (RFQ)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="max-w-7xl mx-auto px-gutter-xl py-12 lg:py-16 flex flex-col gap-10">
+      <div class="flex flex-col gap-4 max-w-3xl">
+        <span class="font-label text-label-md text-secondary uppercase tracking-wider">Truy xuất Nguồn gốc &amp; Cộng đồng Nông dân</span>
+        <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance">
+          3.400 Hecta Rừng Gia vị Hữu cơ &amp; 1.800 Hộ Nông dân Liên kết
+        </h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+          Chúng tôi ký hợp đồng bao tiêu trực tiếp với các hợp tác xã đồng bào Dao, Tày tại Yên Bái và Gia Rai tại Tây Nguyên — loại bỏ hoàn toàn thương lái trung gian và đảm bảo không sử dụng thuốc diệt cỏ Glyphosate.
+        </p>
+      </div>
+
+      <div class="overflow-hidden rounded-xl border border-outline-variant aspect-[16/9]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9-5XQvmomxv6XAlE_O7FvOaQYO4GV9nbVBcLzFwakXNmyxKMNp7i-G7LKxxJ9YzlRymS357BK9ATS0BCmlDsnAkNCyE_6jqn7F_TeTKrnJkXpvxI7cPlYOJM8-HJRak2C3ASNdTpyki5VqlMtH9KyMZ9xcrHfdfdZ3_Yu2lCN065KJR460YKYqHmgyKDuiEqTPuWYbxbnSIONlV4nZwtZG2eIbv9rBeDnZRi0Ht2fsch0b9LIIyGUgbMIlMcC" alt="Đồi quế hữu cơ xanh mướt tại Văn Yên, Yên Bái lúc bình minh" class="w-full h-full object-cover" data-stitch-original-src="0852efe10cb4f793===../../images/sourcing_yenbai_hills.jpg">
+      </div>
+
+      <!-- 3 Sourcing Regions Detail -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3">
+          <span class="font-label text-label-md text-primary">Vùng 1 • Yên Bái (Văn Yên)</span>
+          <h2 class="font-headline text-headline-md text-on-surface">Thủ phủ Quế Rừng</h2>
+          <p class="font-body text-body-md text-on-surface-variant">Độ cao 600–900m, khí hậu ẩm mát quanh năm tạo nên vỏ quế dày và hàm lượng tinh dầu cao nhất Việt Nam.</p>
+          <span class="font-label text-label-md text-secondary pt-2 border-t border-outline-variant tabular-nums">Diện tích liên kết: 2.100 ha</span>
+        </article>
+
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3">
+          <span class="font-label text-label-md text-primary">Vùng 2 • Gia Lai (Chư Sê)</span>
+          <h2 class="font-headline text-headline-md text-on-surface">Cao nguyên Hồ tiêu</h2>
+          <p class="font-body text-body-md text-on-surface-variant">Đất đỏ bazan màu mỡ, canh tác theo mô hình trụ sống sinh thái (cây muồng, keo) giúp giảm xói mòn và sâu bệnh.</p>
+          <span class="font-label text-label-md text-secondary pt-2 border-t border-outline-variant tabular-nums">Diện tích liên kết: 850 ha</span>
+        </article>
+
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3">
+          <span class="font-label text-label-md text-primary">Vùng 3 • Lạng Sơn (Văn Quan)</span>
+          <h2 class="font-headline text-headline-md text-on-surface">Rừng Hồi Bản địa</h2>
+          <p class="font-body text-body-md text-on-surface-variant">Rừng hồi cổ thụ trên 25 năm tuổi, thu hái thủ công hai vụ Xuân và Thu để giữ nguyên 8 cánh đều đẹp.</p>
+          <span class="font-label text-label-md text-secondary pt-2 border-t border-outline-variant tabular-nums">Diện tích liên kết: 450 ha</span>
+        </article>
+      </div>
+
+      <!-- Harvest Calendar Table -->
+      <div class="flex flex-col gap-4 pt-4">
+        <h2 class="font-headline text-headline-lg text-on-surface">Lịch Thu hoạch &amp; Nguồn cung Ổn định Quanh năm</h2>
+        <div class="w-full rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-container-low border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface uppercase">Nông sản</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface uppercase">Vụ thu hoạch chính</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface uppercase">Tồn kho dự trữ lạnh</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface uppercase">Khả năng giao hàng</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant">
+              <tr>
+                <td class="px-5 py-4 font-title text-title-md text-on-surface">Quế Cassia Yên Bái</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Tháng 3–5 (Vụ Xuân) &amp; Tháng 8–10 (Vụ Thu)</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface tabular-nums">800 MT sẵn sàng</td>
+                <td class="px-5 py-4 font-label text-label-md text-secondary">Quanh năm (14–21 ngày)</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-title text-title-md text-on-surface">Hồ tiêu Đen &amp; Trắng</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Tháng 2 – Tháng 4 hàng năm</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface tabular-nums">1.200 MT sẵn sàng</td>
+                <td class="px-5 py-4 font-label text-label-md text-secondary">Quanh năm (10–15 ngày)</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-title text-title-md text-on-surface">Hoa Hồi 8 cánh</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Tháng 8 – Tháng 11 (Vụ Mùa)</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface tabular-nums">350 MT sẵn sàng</td>
+                <td class="px-5 py-4 font-label text-label-md text-secondary">Quanh năm (14–21 ngày)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-on-surface text-surface border-t border-outline-variant mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-lg text-surface">Mộc Quế Việt</span>
+        </div>
+        <p class="font-body text-body-sm text-outline-variant">
+          Công ty TNHH Xuất khẩu Gia vị &amp; Nông sản Hữu cơ Mộc Quế Việt. Kết nối nông sản bản địa với thị trường quốc tế.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Danh mục B2B</span>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Quế Rừng Yên Bái (Cassia)</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hồ tiêu Đen &amp; Trắng</a>
+        <a href="../product-catalog/ProductCatalog.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hoa Hồi &amp; Thảo quả</a>
+        <a href="../product-detail/ProductDetail.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Thông số &amp; Báo giá (RFQ)</a>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Năng lực &amp; Nguồn gốc</span>
+        <a href="../factory-profile/FactoryProfile.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Hồ sơ Nhà máy ISO 22000</a>
+        <a href="../sourcing-sustainability/SourcingSustainability.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Vùng nguyên liệu Hữu cơ</a>
+        <a href="../factory-profile/FactoryProfile.html" class="font-body text-body-sm text-outline-variant hover:text-surface">Chứng nhận USDA / EU Organic</a>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <span class="font-label text-label-md text-surface uppercase tracking-wider">Phòng Xuất khẩu</span>
+        <span class="font-body text-body-sm text-outline-variant">export@mocqueviet.vn</span>
+        <span class="font-body text-body-sm text-outline-variant tabular-nums">+84 24 3918 4500</span>
+        <span class="font-body text-body-sm text-outline-variant">Nhà máy 1: KCN Nam Yên Bái</span>
+        <span class="font-body text-body-sm text-outline-variant">Nhà máy 2: Chư Sê, Gia Lai</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>
